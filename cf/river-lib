@@ -1,0 +1,10 @@
+FROM scratch
+WORKDIR /usr/lib/
+
+COPY --from=ghcr.io/celestial-uprising/firefly:blueman /usr/lib/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:corgi /usr/lib/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:lm-sensors /usr/lib/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:podman /usr/lib/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:pibolt /usr/lib/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:solipsist /usr/lib/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:waybar /usr/lib/* ./

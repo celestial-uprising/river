@@ -1,0 +1,7 @@
+FROM scratch
+WORKDIR /etc/
+
+COPY --from=ghcr.io/celestial-uprising/firefly:blueman /etc/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:lm-sensors /etc/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:waybar /etc/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:dunst /etc/* ./

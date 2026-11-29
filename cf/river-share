@@ -1,0 +1,23 @@
+FROM scratch
+WORKDIR /usr/share/
+
+COPY --from=ghcr.io/celestial-uprising/firefly:buildah /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:blueman /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:btop /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:crun /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:ffmpeg /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:git /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:mgba /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:mpv /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:neovim /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:podman /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:powertop /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:qemu /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:rhun /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:rofi /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:skopeo /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:waybar /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:zathura /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:dunst /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:distrobox /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:pango /usr/share/* ./

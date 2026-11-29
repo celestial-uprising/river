@@ -1,0 +1,15 @@
+FROM scratch
+WORKDIR /usr/lib64/
+
+COPY --from=ghcr.io/celestial-uprising/firefly:libplacebo /usr/lib64/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:blueman /usr/lib64/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:crun /usr/lib64/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:ffmpeg /usr/lib64/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:mgba /usr/lib64/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:mpv /usr/lib64/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:neovim /usr/lib4/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:rofi /usr/lib64/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:virgilrenderer /usr/lib64/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:waybar /usr/lib64/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:zathura /usr/lib64/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:pango /usr/lib64/* ./

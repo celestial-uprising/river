@@ -1,0 +1,6 @@
+FROM scratch
+WORKDIR /usr/include/
+
+COPY --from=ghcr.io/celestial-uprising/firefly:libplacebo /usr/include/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:ffmpeg /usr/include/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:virgilrenderer /usr/include/* ./
