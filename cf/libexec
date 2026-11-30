@@ -6,3 +6,4 @@ COPY --from=ghcr.io/celestial-uprising/firefly:git /usr/libexec/* ./
 COPY --from=ghcr.io/celestial-uprising/firefly:podman /usr/libexec/* ./
 COPY --from=ghcr.io/celestial-uprising/firefly:qemu /usr/libexec/* ./
 COPY --from=ghcr.io/celestial-uprising/firefly:virgilrenderer /usr/libexec/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:plymouth /usr/libexec/* ./

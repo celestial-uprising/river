@@ -8,3 +8,6 @@ COPY --from=ghcr.io/celestial-uprising/firefly:podman /usr/lib/* ./
 COPY --from=ghcr.io/celestial-uprising/firefly:pibolt /usr/lib/* ./
 COPY --from=ghcr.io/celestial-uprising/firefly:solipsist /usr/lib/* ./
 COPY --from=ghcr.io/celestial-uprising/firefly:waybar /usr/lib/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:cpython /usr/lib/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:plymouth /usr/lib/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:podman-compose /usr/lib/* ./

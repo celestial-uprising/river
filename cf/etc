@@ -5,3 +5,6 @@ COPY --from=ghcr.io/celestial-uprising/firefly:blueman /etc/* ./
 COPY --from=ghcr.io/celestial-uprising/firefly:lm-sensors /etc/* ./
 COPY --from=ghcr.io/celestial-uprising/firefly:waybar /etc/* ./
 COPY --from=ghcr.io/celestial-uprising/firefly:dunst /etc/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:distcc /etc/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:dunst /etc/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:plymouth /etc/* ./

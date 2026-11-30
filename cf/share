@@ -21,3 +21,7 @@ COPY --from=ghcr.io/celestial-uprising/firefly:zathura /usr/share/* ./
 COPY --from=ghcr.io/celestial-uprising/firefly:dunst /usr/share/* ./
 COPY --from=ghcr.io/celestial-uprising/firefly:distrobox /usr/share/* ./
 COPY --from=ghcr.io/celestial-uprising/firefly:pango /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:distrobox /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:dunst /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:pango /usr/share/* ./
+COPY --from=ghcr.io/celestial-uprising/firefly:plymouth /usr/share/* ./
